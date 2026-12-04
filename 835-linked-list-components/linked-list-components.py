@@ -5,6 +5,7 @@
 #         self.next = next
 class Solution:
     def numComponents(self, head: ListNode | None, nums: list[int]) -> int:
+        nums=set(nums)
         sol=0
         while head:
             if head.val in nums and (head.next==None or head.next.val not in nums):

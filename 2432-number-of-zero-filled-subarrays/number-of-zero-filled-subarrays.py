@@ -1,7 +1,6 @@
 class Solution:
     def zeroFilledSubarray(self, nums: list[int]) -> int:
-        res=0
-        count=0
+        res,count=0,0
         for num in nums:
             if num==0:
                 count+=1

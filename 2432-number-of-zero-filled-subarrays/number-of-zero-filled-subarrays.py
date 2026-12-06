@@ -1,11 +1,11 @@
 class Solution:
     def zeroFilledSubarray(self, nums: list[int]) -> int:
-        i,res=0,0
-        while i < len(nums):
-            count=0
-            while i<len(nums) and nums[i]==0:
+        res=0
+        count=0
+        for num in nums:
+            if num==0:
                 count+=1
-                i+=1
                 res+=count
-            i+=1
+            else:
+                count=0
         return res
